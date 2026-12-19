@@ -1,0 +1,142 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Resino Box</title>
+<meta name="claude:search" content="Storefront, product detail, bag and checkout pages for Resino Box, an online fine jewelry brand. Browse bestsellers, necklaces, earrings, rings and bracelets in carousels. Clean, minimal, white and gold look similar to modern jewelry shops.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;800&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--fg:#111;--mut:#777;--card:#f3f3f3;--ln:#e6e6e6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{color-scheme:light}html,body{background:#fff}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box;margin:0}body{background:var(--bg);color:var(--fg);font:400 12px/1.4 Jost,Helvetica,Arial,sans-serif}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.w{max-width:1200px;margin:auto;padding:0 32px}
+.top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:14px 0 8px}
+.logo{font:500 18px Jost;letter-spacing:.2em}.mb{visibility:hidden;pointer-events:none;justify-self:start;padding:2px}.ic{display:flex;gap:14px;justify-content:flex-end}.ic svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.5}
+nav{display:flex;gap:26px;justify-content:center;padding:6px 0 14px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase}
+.hero{height:clamp(260px,42vw,560px);background:#f1ede6 center 28%/cover;position:relative;display:grid;place-items:end center;padding-bottom:clamp(20px,4vw,44px);text-align:center;overflow:hidden}.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 45%,#0007)}
+.hero svg{position:absolute;right:50%;top:-6%;height:70%;opacity:.9;margin-right:-120px}
+.hero div{position:relative;z-index:1}
+.hero h2{font:800 14px Archivo;letter-spacing:.03em;text-transform:uppercase;margin-bottom:14px;color:#fff;text-shadow:0 1px 8px #0006}
+.btn{display:block;background:#fff;color:#111;font:500 11px Jost;letter-spacing:.14em;text-transform:uppercase;padding:11px 0;width:180px;margin:auto}
+h3{font:800 15px Archivo;text-transform:uppercase;letter-spacing:.02em}
+.sh{display:flex;justify-content:space-between;align-items:center;padding:34px 0 16px}.ar button{padding:0 6px;font-size:16px;color:var(--mut)}
+.row{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.row::-webkit-scrollbar{display:none}
+.c{flex:0 0 20%;padding-right:0;scroll-snap-align:start;min-width:190px}
+.im{aspect-ratio:3/4;background:var(--card);position:relative;margin-right:4px;display:grid;place-items:center}.im svg{width:70%}
+.im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}.bd{position:absolute;top:8px;right:34px;background:var(--bg);font-size:8.5px;letter-spacing:.08em;padding:3px 9px;text-transform:uppercase}
+.hf{position:absolute;top:6px;right:8px;font-size:12px;color:var(--mut)}
+.c b{display:block;font-weight:500;margin-top:8px;font-size:11px}.c small{display:block;color:var(--mut);font-size:9.5px}
+.cats{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;width:100vw;margin:34px calc(50% - 50vw) 0}body{overflow-x:clip}
+.cat{aspect-ratio:1/1.1;background:var(--g) center/cover;display:grid;place-items:center;color:#fff;font:800 14px Archivo;letter-spacing:.04em;text-transform:uppercase;text-shadow:0 1px 8px #0005}
+.com{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}.com i{aspect-ratio:1;background:var(--g)}
+footer{text-align:center;padding:40px 0;color:var(--mut);font-size:10px;letter-spacing:.14em;text-transform:uppercase}
+@media(max-width:800px){.w{padding:0 16px}nav{display:none;flex-direction:column;gap:0;padding:0 0 8px;border-top:1px solid var(--ln)}nav.open{display:flex}nav a{padding:13px 4px;border-bottom:1px solid var(--ln);font-size:11.5px}.mb{visibility:visible;pointer-events:auto}.hero{height:min(125vw,560px)}.c{flex-basis:46%}.cats{grid-template-columns:repeat(2,1fr)}.com{grid-template-columns:repeat(3,1fr)}.hero svg{margin-right:-60px}}
+[hidden]{display:none!important}
+.hd{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:#fff;border-bottom:1px solid var(--ln)}body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:21;background:#fff}
+.pg{padding:30px 0 4px;text-align:center}.pg small{display:block;color:var(--mut);font-size:10px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}.pg h2{font:800 22px Archivo;text-transform:uppercase}.pg p{color:var(--mut);margin-top:6px}
+.fl{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:20px 0 26px}.fl button{border:1px solid var(--ln);padding:8px 16px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase}.fl button.on{background:var(--fg);color:#fff;border-color:var(--fg)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:30px 4px;padding-bottom:30px}.grid .c{min-width:0}.grid .im{margin-right:0}
+nav a.on{font-weight:500;border-bottom:1px solid var(--fg)}
+@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.fl{gap:6px}.fl button{padding:7px 12px}nav a.on{border-bottom-color:var(--ln)}}
+.hf{top:0;right:2px;padding:6px 8px;line-height:1}.hf.on{color:#b8892e}.hf.x{font-size:13px;color:var(--fg);padding:6px 9px}
+.wl{position:relative;display:flex}.wl i{position:absolute;top:-7px;right:-9px;background:#111;color:#fff;font:500 8px/13px Jost;min-width:13px;height:13px;border-radius:7px;text-align:center;font-style:normal}.wl i:empty{display:none}.wl.on svg{fill:#b8892e;stroke:#b8892e}
+.em{grid-column:1/-1;text-align:center;padding:50px 0 70px}.em p{color:var(--mut);margin-bottom:18px;font-size:13px}.em .btn{background:#111;color:#fff}
+.c{cursor:pointer}.cr{padding:18px 0 4px;color:var(--mut);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.pp{display:grid;grid-template-columns:1.15fr 1fr;gap:48px;padding:10px 0 40px}.gl{display:grid;grid-template-columns:64px 1fr;gap:8px;align-items:start}.th{display:grid;gap:8px}
+.pm,.th .im{margin:0;overflow:hidden}.th .im{cursor:pointer;border:1px solid transparent}.th .im.on{border-color:var(--fg)}
+.pi h1{font:800 22px Archivo;text-transform:uppercase;line-height:1.2;margin:10px 0 6px}.pi .mt{color:var(--mut);font-size:12px}.pi .pr{font-size:17px;margin:12px 0 2px}
+.bd2{display:inline-block;background:#f3f3f3;font-size:9px;letter-spacing:.1em;text-transform:uppercase;padding:3px 9px}
+.pi h4{font:500 10.5px Jost;letter-spacing:.12em;text-transform:uppercase;margin-top:22px}
+.sz{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.sz button{min-width:44px;border:1px solid var(--ln);padding:10px;font-size:11px}.sz button.on{background:var(--fg);color:#fff;border-color:var(--fg)}
+.ac{display:flex;gap:8px;margin:22px 0}.qt{display:flex;border:1px solid var(--ln);align-items:center}.qt button{width:34px;height:46px;font-size:16px}.qt span{width:26px;text-align:center;font-size:13px}
+.ab{flex:1;background:var(--fg);color:#fff;font:500 11px Jost;letter-spacing:.14em;text-transform:uppercase}.pi .hf{position:static;width:46px;padding:0;font-size:18px;border:1px solid var(--ln)}
+.pi details{border-top:1px solid var(--ln);padding:14px 0}.pi details:last-child{border-bottom:1px solid var(--ln)}.pi summary{cursor:pointer;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;list-style:none;display:flex;justify-content:space-between}.pi summary:after{content:'+'}.pi details[open] summary:after{content:'–'}.pi details p{color:var(--mut);margin-top:10px;font-size:12px;line-height:1.6}
+.ts{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--fg);color:#fff;padding:11px 20px;font-size:11px;letter-spacing:.08em;z-index:40;opacity:0;pointer-events:none;transition:.25s;white-space:nowrap}.ts.on{opacity:1}
+@media(max-width:800px){.pp{grid-template-columns:1fr;gap:20px}.gl{grid-template-columns:1fr}.th{order:2;grid-template-columns:repeat(3,1fr)}}
+.ck{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;padding:10px 0 60px;align-items:start}
+.ln{display:grid;grid-template-columns:80px 1fr auto;gap:14px;padding:16px 0;border-bottom:1px solid var(--ln);font-size:12px}.ln .im{width:80px;margin:0}.ln b{font-weight:500;display:block}.ln small{display:block;color:var(--mut);font-size:10.5px}
+.ln .qt{display:inline-flex;margin-top:10px}.ln .qt button{height:32px;width:30px}.rm{display:block;margin-top:10px;font-size:10.5px;color:var(--mut);text-decoration:underline}
+.sm{background:#f7f7f7;padding:20px;margin-bottom:14px}.rw{display:flex;justify-content:space-between;padding:6px 0;font-size:12px}.tt{border-top:1px solid var(--ln);margin-top:8px;padding-top:12px;font-weight:500;font-size:14px}
+.blk{background:#111;color:#fff;width:100%;text-align:center;padding:14px 0}.cl{display:block;text-align:center;margin-top:14px;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;text-decoration:underline}
+#cp h4{font:500 10.5px Jost;letter-spacing:.12em;text-transform:uppercase;margin:22px 0 10px}.sm h4{margin-top:0}
+#cp input:not([type=radio]){display:block;width:100%;border:1px solid var(--ln);padding:12px;margin-bottom:8px;font:inherit;font-size:14px;border-radius:0}#cp input.bad{border-color:#c0392b}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px}#cp label{display:block;padding:8px 0;font-size:12px}.nd{color:var(--mut);font-size:11px;margin-bottom:12px}
+@media(max-width:800px){.ck{grid-template-columns:1fr;gap:20px}}
+</style></head><body>
+<header class="hd"><div class="w"><div class="top"><button class="mb" id="mb" aria-label="Menu" aria-expanded="false"><svg viewBox="0 0 16 16" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 4h12M2 8h12M2 12h12"/></svg></button><a class="logo" href="#">RESINO BOX</a><div class="ic" id="ic"></div></div>
+<nav><a href="#new-in" id="nni">New in</a><a href="#best-sellers" id="nbs">Best seller</a><a href="#collections" id="nco">Collections</a><a href="#">Gifts</a><a href="#">Shop insta</a><a href="#">About us</a></nav></div></header>
+<div id="home"><section class="hero" id="hero"></section>
+<div class="w"><div class="sh"><h3>Fine jewelry made responsibly</h3><span class="ar"><button data-r="r1" data-d="-1">‹</button><button data-r="r1" data-d="1">›</button></span></div><div class="row" id="r1"></div>
+<div class="cats" id="cats"></div>
+<div class="sh"><h3>New in</h3><span class="ar"><button data-r="r2" data-d="-1">‹</button><button data-r="r2" data-d="1">›</button></span></div><div class="row" id="r2"></div>
+<div class="sh"><h3>Get inspired by our community</h3></div><div class="com" id="com"></div>
+</div></div>
+<div id="bs" hidden><div class="w"><div class="pg"><small><a href="#">Home</a> / <span id="bc"></span></small><h2 id="pt"></h2><p id="pd"></p></div><div class="fl" id="fl"></div><div class="grid" id="bg"></div></div></div>
+<div id="pdp" hidden></div><div id="cp" hidden></div>
+<div class="ts" id="ts"></div>
+<div class="w"><footer>© 2026 Resino Box</footer></div>
+<script>
+// ===== IMAGE CONFIG: paste image URLs/data-URIs here to replace placeholders =====
+/*IMG*/
+const $=s=>document.getElementById(s),gold='url(#g)',D='<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6dc95"/><stop offset=".5" stop-color="#c99a3b"/><stop offset="1" stop-color="#7d5a1b"/></linearGradient></defs>';
+const S=(b)=>`<svg viewBox="0 0 100 100">${D}${b}</svg>`;
+const hoop=x=>`<ellipse cx="${x}" cy="50" rx="13" ry="20" fill="none" stroke="${gold}" stroke-width="9"/>`;
+const A={hoop:S(hoop(32)+hoop(68)),
+pearl:S([...Array(21)].map((_,i)=>{const a=Math.PI*(.05+.9*i/20);return`<circle cx="${50+34*Math.cos(a)}" cy="${18+54*Math.sin(a)}" r="4.2" fill="#f4efe6" stroke="#d8d0c0" stroke-width=".6"/>`}).join('')),
+ring:S(`<ellipse cx="50" cy="55" rx="22" ry="13" fill="none" stroke="${gold}" stroke-width="8"/><ellipse cx="50" cy="45" rx="9" ry="6" fill="#f4efe6" stroke="${gold}" stroke-width="3"/>`),
+chain:S(`<ellipse cx="50" cy="52" rx="32" ry="36" fill="none" stroke="${gold}" stroke-width="5" stroke-dasharray="5 2.5"/>`),
+heart:S(`<path d="M22 8Q50 95 50 78M78 8Q50 95 50 78" fill="none" stroke="${gold}" stroke-width="1.5"/><path d="M50 82l-5-6 5-3zM50 82l5-6-5-3z" fill="${gold}"/>`)};
+/*PRODUCTS*/
+let W=new Set();try{W=new Set(JSON.parse(localStorage.getItem('rb_wl')||'[]'))}catch(e){}
+const uc=()=>{const l=$('wl');if(l){$('wc').textContent=W.size||'';l.classList.toggle('on',W.size>0)}};
+const card=(id,i,b,x)=>{const p=PR[id],u=IMG.i[p[4]];return`<div class="c" data-p="${id}"><div class="im">${u?`<img src="${u}" alt="${p[0]}">`:A[p[4]]}${x?'':`<span class="bd">${b||p[3]}</span>`}${x?`<button class="hf x" data-id="${id}" aria-label="Remove from wishlist">✕</button>`:`<button class="hf${W.has(id)?' on':''}" data-id="${id}" aria-label="Save to wishlist">${W.has(id)?'♥':'♡'}</button>`}</div><b>${p[0]}</b><small>${p[1]}</small><small style="color:var(--fg)">₹${p[2].toLocaleString('en-IN')}</small></div>`};
+const SZ={Rings:['5','6','7','8','9'],Bracelets:['S','M','L'],Necklaces:['16"','18"']},DS={Necklaces:'A delicate piece to layer or wear on its own.',Earrings:'Lightweight and comfortable for all-day wear.',Rings:'Made to stack, mix and wear every day.',Bracelets:'Easy to wear and style, from day to evening.'},ST=['','transform:scale(1.9);transform-origin:25% 25%','transform:scale(1.9);transform-origin:75% 75%'];
+let ps='',pq=1,pid='',BG=[];try{BG=JSON.parse(localStorage.getItem('rb_bag')||'[]')}catch(e){}
+const ub=()=>{$('bgc').textContent=BG.reduce((a,x)=>a+x.q,0)||''},tst=m=>{const t=$('ts');t.textContent=m;t.classList.add('on');clearTimeout(tst.t);tst.t=setTimeout(()=>t.classList.remove('on'),1800)},
+pic=(id,s)=>{const p=PR[id],u=IMG.i[p[4]];return u?`<img src="${u}" alt="${p[0]}" style="${s}">`:A[p[4]]};
+const pdp=id=>{const p=PR[id],c=CT[id],s=SZ[c];pid=id;ps='';pq=1;
+$('pdp').innerHTML=`<div class="w"><div class="cr"><a href="#">Home</a> / <a href="#${c.toLowerCase()}">${c}</a> / ${p[0]}</div><div class="pp"><div class="gl"><div class="th">${ST.map((x,i)=>`<div class="im${i?'':' on'}" data-s="${i}">${pic(id,x)}</div>`).join('')}</div><div class="im pm" id="pm">${pic(id,'')}</div></div>
+<div class="pi"><span class="bd2">${p[3]}</span><h1>${p[0]}</h1><div class="mt">${p[1]}</div><div class="pr">₹${p[2].toLocaleString('en-IN')}</div><div class="mt">Inclusive of all taxes</div>
+${s?`<h4>Size</h4><div class="sz" id="sz">${s.map(x=>`<button>${x}</button>`).join('')}</div>`:''}
+<div class="ac"><div class="qt"><button data-q="-1">−</button><span id="qn">1</span><button data-q="1">+</button></div><button class="ab" id="ab">Add to bag</button><button class="hf${W.has(id)?' on':''}" data-id="${id}" aria-label="Save to wishlist">${W.has(id)?'♥':'♡'}</button></div>
+<details open><summary>Description</summary><p>${DS[c]} Crafted in ${p[1]}.</p></details><details><summary>Materials &amp; care</summary><p>Keep dry and store in your Resino Box pouch. Avoid perfume and water to keep the shine.</p></details><details><summary>Shipping &amp; returns</summary><p>Free shipping on orders above ₹2,999. Dispatch in 2–3 business days. Easy 7-day returns.</p></details></div></div>
+<div class="sh"><h3>You may also like</h3></div><div class="row" style="padding-bottom:40px">${ALL.filter(x=>CT[x]==c&&x!=id).slice(0,8).map(x=>card(x)).join('')}</div></div>`};
+$('pdp').onclick=e=>{const t=e.target.closest('button,.th .im');if(!t)return;
+if(t.dataset.s){document.querySelectorAll('.th .im').forEach(x=>x.classList.toggle('on',x==t));$('pm').innerHTML=pic(pid,ST[t.dataset.s])}
+else if(t.dataset.q){pq=Math.min(10,Math.max(1,pq+ +t.dataset.q));$('qn').textContent=pq}
+else if(t.closest('#sz')){ps=t.textContent;document.querySelectorAll('#sz button').forEach(x=>x.classList.toggle('on',x==t))}
+else if(t.id=='ab'){if(SZ[CT[pid]]&&!ps)return tst('Please select a size');const k=BG.find(x=>x.id==pid&&x.s==ps);k?k.q+=pq:BG.push({id:pid,s:ps,q:pq});try{localStorage.setItem('rb_bag',JSON.stringify(BG))}catch(x){}ub();tst('Added to bag')}};
+document.addEventListener('click',e=>{const c=e.target.closest('.c[data-p]');if(c&&!e.target.closest('.hf'))location.hash='p-'+c.dataset.p});
+let OR=null;const sv=()=>{try{localStorage.setItem('rb_bag',JSON.stringify(BG))}catch(x){}},R=n=>'₹'+n.toLocaleString('en-IN'),E=s=>s.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';'),sub=L=>L.reduce((a,x)=>a+PR[x.id][2]*x.q,0),ship=L=>sub(L)>=2999?0:99;
+const sm=L=>`<div class="sm"><h4>Order summary</h4><div class="rw"><span>Subtotal</span><span>${R(sub(L))}</span></div><div class="rw"><span>Shipping</span><span>${ship(L)?R(ship(L)):'Free'}</span></div><div class="rw tt"><span>Total</span><span>${R(sub(L)+ship(L))}</span></div></div>`;
+const line=(x,i,e)=>{const p=PR[x.id];return`<div class="ln"><a class="im" href="#p-${x.id}">${pic(x.id,'')}</a><div><b>${p[0]}</b><small>${p[1]}${x.s?` · Size ${x.s}`:''}</small>${e?`<div class="qt"><button data-i="${i}" data-q="-1">−</button><span>${x.q}</span><button data-i="${i}" data-q="1">+</button></div><button class="rm" data-i="${i}" data-rm="1">Remove</button>`:`<small>Qty ${x.q}</small>`}</div><span>${R(p[2]*x.q)}</span></div>`};
+const empty='<div class="em"><p>Your bag is empty</p><a class="btn" href="#best-sellers">Continue shopping</a></div>';
+const bag=()=>`<div class="w"><div class="pg"><small><a href="#">Home</a> / Bag</small><h2>Your bag</h2></div>${BG.length?`<div class="ck"><div>${BG.map((x,i)=>line(x,i,1)).join('')}</div><div>${sm(BG)}${sub(BG)<2999?`<p class="nd">Add ${R(2999-sub(BG))} more for free shipping</p>`:''}<a class="btn blk" href="#checkout">Checkout</a><a class="cl" href="#best-sellers">Continue shopping</a></div></div>`:empty}</div>`;
+const co=()=>!BG.length?bag():`<div class="w"><div class="pg"><small><a href="#bag">Bag</a> / Checkout</small><h2>Checkout</h2></div><div class="ck"><div><h4>Contact</h4><input id="em" type="email" placeholder="Email" autocomplete="email"><input id="ph" type="tel" placeholder="Phone number" autocomplete="tel"><h4>Shipping address</h4><input id="nm" placeholder="Full name" autocomplete="name"><input id="ad" placeholder="Address" autocomplete="street-address"><div class="r2"><input id="ct" placeholder="City"><input id="pn" placeholder="PIN code" inputmode="numeric"></div><input id="st" placeholder="State"><h4>Payment</h4><label><input type="radio" name="py" checked> Cash on delivery</label><label><input type="radio" name="py"> UPI</label><label><input type="radio" name="py"> Card</label><p class="nd">Online payments will be connected with the backend.</p></div><div>${BG.map(x=>line(x)).join('')}${sm(BG)}<button class="btn blk" id="po">Place order</button></div></div></div>`;
+const od=()=>OR?`<div class="w"><div class="pg"><small>Order confirmed</small><h2>Thank you, ${E(OR.n.split(' ')[0])}!</h2><p>Order <b>${OR.id}</b> · ${OR.py}</p><p>Updates will be sent to ${E(OR.e)}</p></div><div style="max-width:560px;margin:24px auto 60px">${OR.it.map(x=>line(x)).join('')}${sm(OR.it)}<a class="btn blk" href="#best-sellers">Continue shopping</a></div></div>`:bag();
+const RT={bag,checkout:co,order:od};
+$('cp').onclick=e=>{const t=e.target.closest('button');if(!t)return;
+if(t.id=='po'){const g=i=>$(i).value.trim();let ok=1;[['em',/^\S+@\S+\.\S+$/],['ph',/^\+?[\d\s-]{10,}$/],['nm',/./],['ad',/./],['ct',/./],['pn',/^\d{6}$/],['st',/./]].forEach(([i,r])=>{const v=r.test(g(i));$(i).classList.toggle('bad',!v);ok&=v});if(!ok)return tst('Please check the highlighted fields');
+OR={id:'RB'+String(Date.now()).slice(-6),e:g('em'),n:g('nm'),it:[...BG],py:document.querySelector('input[name=py]:checked').parentNode.textContent.trim()};BG=[];sv();ub();location.hash='order';return}
+const i=+t.dataset.i;if(t.dataset.rm)BG.splice(i,1);else if(t.dataset.q)BG[i].q=Math.min(10,Math.max(1,BG[i].q+ +t.dataset.q));else return;sv();ub();$('cp').innerHTML=bag()};
+$('r1').innerHTML=R1.map(x=>card(x)).join('');
+$('r2').innerHTML=NEW.map(x=>card(x)).join('');
+const gr=['#d9c4b0,#b08a6a','#e8d9cf,#a8826a','#cdd6dc,#7a8c98','#ecd9c8,#c8a07c'];
+$('cats').innerHTML=['Necklaces','Earrings','Rings','Bracelets'].map((n,i)=>`<a href="#${n.toLowerCase()}" class="cat" style="--g:${IMG.cat[i]?`url(${IMG.cat[i]})`:`linear-gradient(160deg,${gr[i]})`}">${n}</a>`).join('');
+$('com').innerHTML=[0,1,2,3,4,5].map(i=>`<i style="--g:${IMG.comm[i]?`url(${IMG.comm[i]}) center/cover`:`linear-gradient(${150+i*30}deg,${gr[i%4]})`}"></i>`).join('');
+const h=$('hero');if(IMG.hero)h.style.backgroundImage=`url(${IMG.hero})`;else h.innerHTML=A.hoop.replace('<svg','<svg style="position:absolute;right:50%;top:-6%;height:80%;width:auto;margin-right:-160px"');
+h.insertAdjacentHTML('beforeend','<div><h2>What’s in Resino Box?</h2><a class="btn" href="#all">Shop now</a></div>');
+const ic=['<circle cx="7" cy="7" r="5"/><path d="M11 11l4 4"/>','<path d="M8 14S2 10 2 6a3 3 0 016-1 3 3 0 016 1c0 4-6 8-6 8z"/>','<path d="M3 5h10l1 9H2zM6 5a2 2 0 014 0"/>'];
+$('ic').innerHTML=ic.map((p,i)=>{const v=`<svg viewBox="0 0 16 16">${p}</svg>`;return i==1?`<a href="#wishlist" id="wl" class="wl" aria-label="Wishlist">${v}<i id="wc"></i></a>`:i==2?`<a href="#bag" class="wl" aria-label="Bag">${v}<i id="bgc"></i></a>`:v}).join('');uc();ub();
+const nv=document.querySelector('nav'),mb=$('mb');mb.onclick=()=>mb.setAttribute('aria-expanded',nv.classList.toggle('open'));nv.onclick=e=>{if(e.target.tagName=='A'){nv.classList.remove('open');mb.setAttribute('aria-expanded',false)}};
+document.querySelectorAll('.ar button').forEach(b=>b.onclick=()=>{const r=$(b.dataset.r);r.scrollBy({left:b.dataset.d*r.clientWidth*.8,behavior:'smooth'})});
+const PG={'best-sellers':['Best sellers','Our most loved pieces, all in one place',BS,'Best seller','nbs'],'collections':['Collections','Curated pieces from the Resino Box collection',CO,'','nco'],'wishlist':['Wishlist','',()=>[...W],'','',1],'all':['What’s in Resino Box?','Every piece in the Resino Box collection',()=>Object.keys(PR),'','',0],'new-in':['New in','The latest arrivals, fresh from our studio',[...new Set(NEW)],'','nni']};
+const ALL=[...new Set([...BS,...NEW,...CO,...RG])];
+['Necklaces','Earrings','Rings','Bracelets'].forEach(c=>PG[c.toLowerCase()]=[c,`All our ${c.toLowerCase()}, in one place`,ALL.filter(id=>CT[id]==c),'','',1]);
+let cf='All',cp='best-sellers';const FL=['All','Necklaces','Earrings','Rings','Bracelets'];
+const rb=()=>{const g=PG[cp];$('fl').hidden=!!g[5];const L=typeof g[2]=='function'?g[2]():g[2];if(cp=='wishlist')$('pd').textContent=L.length?`${L.length} saved piece${L.length>1?'s':''}`:'Tap the heart on any piece to save it here';$('fl').innerHTML=FL.filter(f=>f=='All'||L.some(id=>CT[id]==f)).map(f=>`<button class="${f==cf?'on':''}" data-f="${f}">${f}</button>`).join('');$('bg').innerHTML=L.length?L.filter(id=>cf=='All'||CT[id]==cf).map((id,i)=>card(id,i,i<4&&cf=='All'?g[3]:'',cp=='wishlist')).join(''):'<div class="em"><p>Your wishlist is empty</p><a class="btn" href="#best-sellers">Continue shopping</a></div>'};
+$('fl').onclick=e=>{if(e.target.dataset.f){cf=e.target.dataset.f;rb()}};
+const pg=()=>{const k=location.hash.slice(1),b=k in PG,q=k.startsWith('p-')&&PR[k.slice(2)],v=RT.hasOwnProperty(k)&&RT[k];if(b){cp=k;cf='All';const g=PG[k];$('bc').textContent=$('pt').textContent=g[0];$('pd').textContent=g[1];rb()}if(q)pdp(k.slice(2));if(v)$('cp').innerHTML=v();$('home').hidden=b||!!q||!!v;$('cp').hidden=!v;$('bs').hidden=!b;$('pdp').hidden=!q;for(const x in PG)if(PG[x][4])$(PG[x][4]).classList.toggle('on',x==k);scrollTo(0,0)};
+document.addEventListener('click',e=>{const b=e.target.closest('.hf');if(!b)return;const id=b.dataset.id,on=!W.has(id);on?W.add(id):W.delete(id);try{localStorage.setItem('rb_wl',JSON.stringify([...W]))}catch(x){}
+document.querySelectorAll('.hf').forEach(h=>{if(h.dataset.id==id&&!h.classList.contains('x')){h.classList.toggle('on',on);h.textContent=on?'♥':'♡'}});uc();if(cp=='wishlist'&&!$('bs').hidden)rb()});
+addEventListener('hashchange',pg);pg();
+</script></body></html>
